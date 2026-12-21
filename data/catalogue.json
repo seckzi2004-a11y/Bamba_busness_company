@@ -1,9 +1,12 @@
 {
   "settings": {
-    "whatsapp": "",
-    "phone": "",
-    "address": "",
-    "hours": ""
+    "whatsapp": "221765817386",
+    "phone": "221781848024",
+    "address": "Sénégal - Dakar - Rufisque",
+    "hours": "24H/24, 7J/7",
+    "instagram": "https://www.instagram.com/paparazzi_by_bbc?dmpr=MXVwMDVqOWE3MHV5cQ%3D%3D&utm_source=qr",
+    "tiktok": "https://www.tiktok.com/@bamba_busness_compagnies?_r=1&_t=ZS-9CQJDekfGYo",
+    "Snapchat": "https://snapchat.com/t/XuAAUK3y"
   },
   "categories": [
     "Téléviseurs",
@@ -13,6 +16,7 @@
     "Informatique",
     "Petit électroménager",
     "Son et audio",
+    "Auto-mobile",
     "Autres appareils"
   ],
   "products": [
