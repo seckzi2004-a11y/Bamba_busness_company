@@ -85,7 +85,7 @@
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
   $("#export").addEventListener("click", async () => {
-    data.settings = { whatsapp: $("#s-wa").value.trim(), phone: $("#s-ph").value.trim(), address: $("#s-ad").value.trim(), hours: $("#s-ho").value.trim() };
+    data.settings = { whatsapp: $("#s-wa").value.trim(), phone: $("#s-ph").value.trim(), address: $("#s-ad").value.trim(), hours: $("#s-ho").value.trim(), instagram: $("#s-ig").value.trim(), tiktok: $("#s-tt").value.trim(), snapchat: $("#s-sc").value.trim() };
     save("catalogue.json", new Blob([JSON.stringify(data, null, 2) + "\n"], { type: "application/json" }));
     for (const [path, blob] of photos) { await new Promise((r) => setTimeout(r, 350)); save(path.split("/").pop(), blob); }
     say($("#exp-msg"), "Fichiers téléchargés : catalogue.json" + (photos.size ? " et " + photos.size + " photo" + (photos.size > 1 ? "s" : "") : "") + ". Si le navigateur en bloque, autorisez les téléchargements multiples.");
@@ -98,7 +98,7 @@
     } catch (_) { say($("#msg"), "Impossible de lire data/catalogue.json. Ouvrez cette page avec Live Server (voir README.md).", true); }
     $("#f-cat").replaceChildren(...data.categories.map((c) => h("option", { value: c }, c)));
     const s = data.settings || {};
-    $("#s-wa").value = s.whatsapp || ""; $("#s-ph").value = s.phone || ""; $("#s-ad").value = s.address || ""; $("#s-ho").value = s.hours || "";
+    $("#s-wa").value = s.whatsapp || ""; $("#s-ph").value = s.phone || ""; $("#s-ad").value = s.address || ""; $("#s-ho").value = s.hours || ""; $("#s-ig").value = s.instagram || ""; $("#s-tt").value = s.tiktok || ""; $("#s-sc").value = s.snapchat || "";
     renderList();
   })();
 })();
