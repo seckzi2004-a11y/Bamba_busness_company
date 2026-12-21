@@ -73,10 +73,10 @@
   }
 
   const icons = {
-    wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.8A8 8 0 1 1 21 12z"/></svg>',
-    ig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
-    sc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-5 2.2-5 5v3c-1 .5-2.5.7-3 .9.5 1 1.8 1.2 2.6 1.4-.3 1-1.1 1.6-2 2 1.4.8 2.800.7 3.900 1.200.7.5 1.300 1.500 3.500 1.500s2.800-1 3.500-1.500c1.100-.5 2.500-.4 3.900-1.200-.9-.4-1.700-1-2-2 .8-.2 2.100-.4 2.600-1.400-.5-.2-2-.4-3-.9V8c0-2.800-2-5-5-5z"/></svg>',
-    tt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg>'
+    wa: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.8A8 8 0 1 1 21 12z"/></svg>',
+    ig: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    sc: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-5 2.2-5 5v3c-1 .5-2.5.7-3 .9.5 1 1.8 1.2 2.6 1.4-.3 1-1.1 1.6-2 2 1.4.8 2.800.7 3.900 1.200.7.5 1.300 1.500 3.500 1.500s2.800-1 3.500-1.500c1.100-.5 2.500-.4 3.900-1.200-.9-.4-1.700-1-2-2 .8-.2 2.100-.4 2.600-1.400-.5-.2-2-.4-3-.9V8c0-2.800-2-5-5-5z"/></svg>',
+    tt: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg>'
   };
   // Accepte un lien complet (https://...) ou un simple nom d'utilisateur (avec ou sans @).
   const socialUrl = (v, base) => /^https?:\/\//i.test(v) ? v : base + String(v).trim().replace(/^@/, "");
