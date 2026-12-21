@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gestion du catalogue · Bamba Business Company</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page de gestion : non liée depuis le site, non indexée. Elle ne modifie rien en ligne :
+       elle fabrique le fichier catalogue.json et les photos, que vous placez ensuite dans le projet. -->
+  <div class="admin-wrap">
+    <h1 style="font-family:var(--font-display);font-stretch:80%;text-transform:uppercase;margin:0 0 .3rem">Gestion du <span class="gold-text">catalogue</span></h1>
+    <p style="color:var(--muted);margin:0 0 1.5rem">Ajoutez vos articles, puis cliquez sur « Exporter ». Placez les fichiers téléchargés dans le projet et envoyez-les sur GitHub (voir README.md).</p>
+
+    <div class="panel">
+      <h2 id="form-title">Nouvel article</h2>
+      <form class="form" id="form">
+        <label for="f-name">Nom de l'article<input id="f-name" required placeholder="Ex. Climatiseur split 1,5 CV"></label>
+        <div class="row2">
+          <label for="f-cat">Catégorie<select id="f-cat"></select></label>
+          <label for="f-price">Prix (FCFA)<input id="f-price" type="number" min="0" step="500" inputmode="numeric" required></label>
+        </div>
+        <label for="f-desc">Description courte<textarea id="f-desc" placeholder="Marque, capacité, garantie…"></textarea></label>
+        <label for="f-img">Photo<input id="f-img" type="file" accept="image/*"></label>
+        <img class="preview" id="prev" alt="" hidden>
+        <label class="check" for="f-av"><input id="f-av" type="checkbox" checked>Disponible en stock</label>
+        <p class="msg" id="msg"></p>
+        <div class="actions-row">
+          <button class="btn btn-gold" type="submit" id="save">Ajouter à la liste</button>
+          <button class="btn btn-glass" type="button" id="cancel" hidden>Annuler la modification</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="panel">
+      <h2>Articles (<span id="count">0</span>)</h2>
+      <div class="list" id="list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Coordonnées</h2>
+      <div class="form">
+        <label for="s-wa">Numéro WhatsApp avec l'indicatif<input id="s-wa" inputmode="tel" placeholder="221765817386"></label>
+        <label for="s-ph">Téléphone<input id="s-ph" inputmode="tel" placeholder="+221 77 123 45 67"></label>
+        <label for="s-ad">Adresse<input id="s-ad" placeholder="Quartier, ville"></label>
+        <label for="s-ho">Horaires<input id="s-ho" placeholder="Lun-Sam, 8h-20h"></label>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Exporter</h2>
+      <ol class="steps">
+        <li>Cliquez sur « Exporter » : le navigateur télécharge <b>catalogue.json</b> et une photo par article nouveau ou modifié.</li>
+        <li>Mettez <b>catalogue.json</b> dans le dossier <b>data/</b> du projet (remplacez l'ancien).</li>
+        <li>Mettez les photos dans le dossier <b>images/products/</b>.</li>
+        <li>Dans VS Code : Commit, puis Push. Le site se met à jour en quelques minutes.</li>
+      </ol>
+      <p class="msg" id="exp-msg"></p>
+      <div class="actions-row"><button class="btn btn-gold" type="button" id="export">Exporter</button></div>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+</html>

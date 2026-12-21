@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "whatsapp": "",
+    "phone": "",
+    "address": "",
+    "hours": ""
+  },
+  "categories": [
+    "Téléviseurs",
+    "Réfrigérateurs et congélateurs",
+    "Climatisation et ventilation",
+    "Téléphones et tablettes",
+    "Informatique",
+    "Petit électroménager",
+    "Son et audio",
+    "Autres appareils"
+  ],
+  "products": [
+    { "id": "ex1", "name": "Téléviseur LED 43 pouces", "cat": "Téléviseurs", "price": 135000, "desc": "Full HD, 2 ports HDMI, entrée USB.", "img": "", "available": true, "example": true },
+    { "id": "ex2", "name": "Réfrigérateur 2 portes", "cat": "Réfrigérateurs et congélateurs", "price": 185000, "desc": "Faible consommation, dégivrage automatique.", "img": "", "available": true, "example": true },
+    { "id": "ex3", "name": "Ventilateur sur pied", "cat": "Climatisation et ventilation", "price": 22500, "desc": "3 vitesses, hauteur réglable.", "img": "", "available": false, "example": true }
+  ]
+}

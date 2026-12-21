@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bamba Business Company</title>
+  <meta name="description" content="Bamba Business Company vend tout Produit électrique et électronique : télévisions, froid, climatisation, téléphones, informatique, Auto-mobile. Catalogue avec prix en FCFA et commande par WhatsApp.">
+  <meta name="theme-color" content="#070706">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="head">
+    <div class="wrap top">
+      <a class="brand" href="#haut"><img src="assets/logo-mark.png" alt="BBC"><span>Bamba Business Company</span></a>
+      <nav class="nav"><a href="#catalogue">Catalogue</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="haut">
+      <div>
+        <div class="eyebrow">Électronique et électroménager</div>
+        <h1>Tous vos <span class="gold-text">Produit</span>, un seul magasin</h1>
+        <p>Télévisions, réfrigérateurs, climatiseurs, téléphones, informatique, Auto-mobile et tout appareil électrique. Choisissez dans le catalogue, puis commandez par WhatsApp.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold shine" href="#catalogue">Voir le catalogue</a>
+          <a class="btn btn-glass" id="hero-wa" href="#" target="_blank" rel="noopener" hidden>Écrire sur WhatsApp</a>
+        </div>
+      </div>
+      <div class="art"><div class="plate"><img src="assets/logo.png" alt="Bamba Business Company by Paparazzi"></div></div>
+    </section>
+
+    <section class="wrap perks">
+      <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><div><b>Tout appareil électrique</b><span>Télévisions, froid, climatisation, téléphones, informatique et plus.</span></div></div>
+      <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><div><b>Prix clairs en FCFA</b><span>Chaque article du catalogue affiche son prix, sans surprise.</span></div></div>
+      <div class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-5.8A8 8 0 1 1 21 12z"/></svg><div><b>Commande par WhatsApp</b><span>Un clic sur un article, et la discussion s'ouvre avec votre choix.</span></div></div>
+    </section>
+
+    <section class="wrap catalog" id="catalogue">
+      <div class="sec-head"><h2>Le catalogue</h2></div>
+      <div class="tools"><input type="search" id="q" placeholder="Rechercher un article" aria-label="Rechercher un article"></div>
+      <div class="chips" id="chips"></div>
+      <div id="list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="contact"><div class="wrap">
+      <h2>Nous trouver</h2>
+      <dl class="cgrid" id="contact-grid"></dl>
+    </div></div>
+    <div class="wrap foot">© <span id="year">2026</span> Bamba Business Company</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
